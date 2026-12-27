@@ -1,4 +1,6 @@
 # CRAShield — EU Cyber Resilience Act (CRA) SBOM & Compliance Engine
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-iix-ai-crashield-0aa6392f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-iix-ai-crashield-0aa6392f)
+
 
 [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-CRAShield%20EU%20CRA-2ea44f?logo=github)](https://github.com/marketplace/actions/crashield-eu-cyber-resilience-act-sbom-compliance-gate)
 
